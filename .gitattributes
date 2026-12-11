@@ -1,0 +1,8 @@
+# 统一按 LF 检出：跨平台位字节一致，门禁判据不因换行漂移
+* text=auto eol=lf
+
+# 明确二进制（本包当前无二进制，留作约定）
+*.png binary
+*.jpg binary
+*.ico binary
+*.zip binary
