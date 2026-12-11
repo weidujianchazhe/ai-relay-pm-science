@@ -9,8 +9,6 @@
 >
 > **包结构**：[`SKILL.md`](skill/SKILL.md)（只做路由）· [`MANIFEST.md`](skill/MANIFEST.md)（版本与清单唯一落点）· [`references/`](skill/references/)（协议正文，含 `repro-quality.md` 可重复性判据）· [`scripts/`](skill/scripts/)（可执行门禁 28 个）· `templates/` · `config/` · `adapters/` · `ci/` · `blueprint/`。
 
-**核心哲学：课题可以复杂沉重，AI 接手只读所需——负担不随课题规模增长。**
-
 ---
 
 ## 语言版本（Language versions）
